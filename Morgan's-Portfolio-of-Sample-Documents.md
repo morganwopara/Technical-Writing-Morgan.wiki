@@ -9,3 +9,6 @@ Here is my documentation
 
 
 ![This is a demo logo](https://github.com/morganwopara/Technical-Writing-Morgan/blob/main/Morgan-logo.JPG)
+
+
+[morganwopara@gmail.com](mailto:morganwopara@gmail.com)
